@@ -621,6 +621,14 @@ footer { border-top: 1px solid var(--ink); }
   border: 0;
 }
 
+#presentation { scroll-margin-top: calc(var(--bar) + 16px); }
+.hydromer-presentation { aspect-ratio: 16 / 10; }
+.presentation-link { margin-top: 12px; }
+
+@media (max-width: 780px) {
+  .hydromer-presentation { min-height: 620px; }
+}
+
 .case-top > section.case-split, .case-gallery { padding-block: 0; }
 .case-gallery { margin-block: clamp(24px, 3.4vw, 48px); }
 .case-gallery h2 { margin-bottom: 14px; }
